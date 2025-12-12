@@ -88,8 +88,7 @@ $validated = $request->validate([
 
     /**
      * Update the specified resource in storage.
-     * UPDATE - Actualizar unidad temática
-     */
+   */
 
     public function update(Request $request, $id)
     {

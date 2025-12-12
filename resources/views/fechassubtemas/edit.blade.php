@@ -23,6 +23,7 @@
                         @method('PUT')
 
 
+
         {{-- No de unidad --}}
         <div class="mb-3">
             <label for="no_de_unidad" class="form-label">No. de unidad *</label>
