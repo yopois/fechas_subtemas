@@ -34,7 +34,7 @@ Route::put('/fechassubtemas/{id}', [FechasSubtemasController::class, 'update'])
 Route::put('/fechassubtemas/{no_de_unidad}/{materia}', [FechasSubtemasController::class, 'update'])
     ->name('fechassubtemas.update');
 
-Route::delete('/fechassubtemas/{no_de_unidad}/{materia}', [FechasSubtemasController::class, 'destroy'])
+Route::delete('/fechassubtemas/{id}', [FechasSubtemasController::class, 'destroy'])
     ->name('fechassubtemas.destroy');
 
 
